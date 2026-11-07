@@ -5,7 +5,7 @@ import type { Service } from "../data/site";
 
 export default function ServiceCard({ service, index }: { service: Service; index: number }) {
   const { icon: Icon, title, description } = service;
-  const message = `Hello Vasisth, I would like to enquire about "${title}". Please share more details.`;
+  // const message = `Hello Vasisth, I would like to enquire about "${title}". Please share more details.`;
   return (
     <motion.article
       initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-40px" }}
