@@ -28,6 +28,7 @@ export default function Navbar() {
           ))}
         </nav>
 
+
         <div className="flex items-center gap-2">
           <motion.a
             whileHover={{ scale: 1.04 }}
